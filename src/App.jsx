@@ -8,23 +8,37 @@ import DynamicCardArray from "./project/DynamicCardArray.jsx"
 import Counter from "./project/Counter.jsx"
 import Searchablelist from "./project/Searchablelist.jsx"
 import Accordion from "./project/Accordion.jsx"
-import DynamicFormFields from "./project/DynamicFormFields.jsx"
-import {BrowserRouter, Routes, Route} from "react-router"
+import DynamicFormFields from "./project/DynamicFormFields.jsx";
+import Counterwithmultistateupd from "./project/Counterwithmultistateupd.jsx";
+import Stopwatch from './project/Stopwatch.jsx';
+import Timer_cleanup from './project/Timer_cleanup.jsx'
+import Timer_cleanup_app2 from './project/Timer_cleanup_app2.jsx'
+import Debounced from './project/Debounced.jsx'
+import Throttling from './project/Throttling.jsx'
+import DocumentTitle from './project/DocumentTitle.jsx'
+import { BrowserRouter, Routes, Route } from "react-router"
 
 function App() {
 
   return (
     <>
-    <BrowserRouter>
-      <Routes>
-        <Route path='/' element={<Reusable_profile_cards />}/>
-        <Route path='/second' element={<DynamicCardArray />}/>
-        <Route path='/third' element={<Counter />}/>
-        <Route path='/fourth' element={<Searchablelist />}/>
-        <Route path='/fifth' element={<Accordion />}/>
-        <Route path='/sixth' element={<DynamicFormFields />}/>
-      </Routes>
-    </BrowserRouter>
+      <BrowserRouter>
+        <Routes>
+          <Route path='/' element={<Reusable_profile_cards />} />
+          <Route path='/second' element={<DynamicCardArray />} />
+          <Route path='/third' element={<Counter />} />
+          <Route path='/fourth' element={<Searchablelist />} />
+          <Route path='/fifth' element={<Accordion />} />
+          <Route path='/sixth' element={<DynamicFormFields />} />
+          <Route path='/day2one' element={<Counterwithmultistateupd />} />
+          <Route path='/day2two' element={<Stopwatch />} />
+          <Route path='/day2three' element={<Timer_cleanup />} />
+          <Route path='/day2three2' element={<Timer_cleanup_app2 />} />
+          <Route path='/day2three3' element={<Debounced />} />
+          <Route path='/day2three4' element={<Throttling />} />
+          <Route path='/day2three5' element={<DocumentTitle />} />
+        </Routes>
+      </BrowserRouter>
     </>
   )
 }
