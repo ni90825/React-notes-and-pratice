@@ -16,6 +16,9 @@ import Timer_cleanup_app2 from './project/Timer_cleanup_app2.jsx'
 import Debounced from './project/Debounced.jsx'
 import Throttling from './project/Throttling.jsx'
 import DocumentTitle from './project/DocumentTitle.jsx'
+import Expensive_usememo from './project/Expensive_usememo.jsx';
+import Productfilter_useMemo from './project/Productfilter_useMemo.jsx'
+import ParentChildrender from './project/ParentChildrender.jsx'
 import { BrowserRouter, Routes, Route } from "react-router"
 
 function App() {
@@ -37,6 +40,9 @@ function App() {
           <Route path='/day2three3' element={<Debounced />} />
           <Route path='/day2three4' element={<Throttling />} />
           <Route path='/day2three5' element={<DocumentTitle />} />
+          <Route path='/day3one' element={<Expensive_usememo />} />
+          <Route path='/day3two' element={<Productfilter_useMemo />} />
+          <Route path='/day3three' element={<ParentChildrender />} />
         </Routes>
       </BrowserRouter>
     </>
