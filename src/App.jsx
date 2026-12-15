@@ -19,6 +19,8 @@ import DocumentTitle from './project/DocumentTitle.jsx'
 import Expensive_usememo from './project/Expensive_usememo.jsx';
 import Productfilter_useMemo from './project/Productfilter_useMemo.jsx'
 import ParentChildrender from './project/ParentChildrender.jsx'
+import ThemeManagement from './project/ThemeManagement.jsx'
+import Shopping_cart from './project/Shopping_cart.jsx'
 import { BrowserRouter, Routes, Route } from "react-router"
 
 function App() {
@@ -43,6 +45,8 @@ function App() {
           <Route path='/day3one' element={<Expensive_usememo />} />
           <Route path='/day3two' element={<Productfilter_useMemo />} />
           <Route path='/day3three' element={<ParentChildrender />} />
+          <Route path='/day3four' element={<ThemeManagement />} />
+          <Route path='/day3five' element={<Shopping_cart />} />
         </Routes>
       </BrowserRouter>
     </>
