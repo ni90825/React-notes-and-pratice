@@ -21,6 +21,10 @@ import Productfilter_useMemo from './project/Productfilter_useMemo.jsx'
 import ParentChildrender from './project/ParentChildrender.jsx'
 import ThemeManagement from './project/ThemeManagement.jsx'
 import Shopping_cart from './project/Shopping_cart.jsx'
+import Shopping_cart_global from './project/Shopping_cart_global.jsx'
+import Debounce_customhooks from './project/Debounce_customhooks.jsx'
+import LocalStorage from './project/LocalStorage.jsx'
+import Tooltip from './project/Tooltip.jsx'
 import { BrowserRouter, Routes, Route } from "react-router"
 
 function App() {
@@ -47,6 +51,10 @@ function App() {
           <Route path='/day3three' element={<ParentChildrender />} />
           <Route path='/day3four' element={<ThemeManagement />} />
           <Route path='/day3five' element={<Shopping_cart />} />
+          <Route path='/day3SIX' element={<Shopping_cart_global />} />
+          <Route path='/day3SEVEN' element={<Debounce_customhooks />} />
+          <Route path='/day3Nine' element={<LocalStorage />} />
+          <Route path='/day3Ten' element={<Tooltip />} />
         </Routes>
       </BrowserRouter>
     </>
