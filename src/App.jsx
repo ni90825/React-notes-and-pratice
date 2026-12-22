@@ -25,6 +25,8 @@ import Shopping_cart_global from './project/Shopping_cart_global.jsx'
 import Debounce_customhooks from './project/Debounce_customhooks.jsx'
 import LocalStorage from './project/LocalStorage.jsx'
 import Tooltip from './project/Tooltip.jsx'
+import Reusable_component_ref from './project/Reusable_component_ref.jsx'
+import Large_Searchable_List from './project/Large_Searchable_List.jsx'
 import { BrowserRouter, Routes, Route } from "react-router"
 
 function App() {
@@ -55,6 +57,8 @@ function App() {
           <Route path='/day3SEVEN' element={<Debounce_customhooks />} />
           <Route path='/day3Nine' element={<LocalStorage />} />
           <Route path='/day3Ten' element={<Tooltip />} />
+          <Route path='/day3ele' element={<Reusable_component_ref />} />
+          <Route path='/day3twe' element={<Large_Searchable_List />} />
         </Routes>
       </BrowserRouter>
     </>
